@@ -26,13 +26,13 @@
   - 사전정의된 Parameter만 사용가능하며, 별도 Parameter가 사용되야 할 경우 사전 협의가 필요합니다.
   - `click_id`는 포스트백을 수신하고자 할 경우 필수값입니다. Unique transaction id가 없을 경우 고정값을 넣어도 상관없습니다.
   - 상세집계는 `aff_source`로 전달된 값으로만 가능합니다. 만약, 여러값이 조합되어야 할경우 {id}_{app} 과 같이 하나값으로 조합해서 사용하시기 바랍니다.
-  - 파라미너는 URL Encode이 필요합니다. 만약 #,& 과 같은 특수문자가 그대로 사용될 경우 설치페이지까지 정상적으로 이동하지 못할 수 있습니다.
+  - 모든 Parameter는 URL Encode이 필요합니다. 만약 #,& 과 같은 특수문자가 그대로 사용될 경우 설치페이지까지 정상적으로 이동하지 못할 수 있습니다.
   - `google_aid` 나 `ios_ifa`는 성과측정시 사용되므로 잘못된 값이 전달되지 않도록 유의하시기 바랍니다. 만약, 추출이 불가능할 경우 값을 비워서 전달하시기 바랍니다.
 
 #### 규격
 * `google_aid` (Recommend) Android Google AID
 * `ios_ifa` (Recommend) iOS IDFA
-* `click_id` 파트너사에서 사용하는 Unique transaction id. 포스트백 전달 시 필수값
+* `click_id` <u>**(포스트백 전달 시 필수값)**</u> 파트너사에서 사용하는 Unique transaction id. 
 * `aff_source` (Recommend) 파트너사에서 사용하는 소스정보 (소스별 성과 분석 가능)
 * `aff_sub_source` 파트너사에서 사용하는 서브소스 정보
 * `aff_id` 파트너사의 캠페인 정보
