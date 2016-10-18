@@ -24,7 +24,7 @@
 ## Crosstarget Tracking URL
 #### URL 형식
 * http://[도메인]/[버전]/click/[파트너명]/[인증키]/[캠페인번호]
-* 예제) http://partners-api.a-link.co.kr/v4/click/[파트너명:crosstarget]/[인증키:1234567890abcdefghijklmnopqrstuvwxyz1234]/[캠페인번호:12345]
+* 예제) http://partners-api.a-link.co.kr/v4/click/crosstarget/1234567890abcdefghijklmnopqrstuvwxyz1234/12345
 
 #### 제약사항
   - 사전정의된 Parameter만 사용가능하며, 별도 Parameter가 사용되야 할 경우 사전 협의가 필요합니다.
