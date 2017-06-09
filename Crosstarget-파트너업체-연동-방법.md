@@ -91,6 +91,8 @@
 * `{android_id}` Android ID
 * `{aid_or_ifa}` Android Google AID 나 iOS IDFA 중 존재하는 값을 전달
 * `{trk_name}` 광고주트래킹 업체명
+* `{user_agent}` 설치단말의 UserAgent
+* `{remain_cap}` Affolio의 경우 일잔여 설치수
 
 #### 예제
 > `http://postback_url`?click_id={aff_click_id}&event={event}&ios_ifa={ios_ifa}&google_aid={google_aid}&d_model={device_model}&d_os={platform}&d_ip={device_ip}&sub1={aff_sub}&sub2={aff_sub2}&sub3={aff_sub3}&sub4={aff_sub4}&sub5={aff_sub5}&convertion_time={datetime_kst}
