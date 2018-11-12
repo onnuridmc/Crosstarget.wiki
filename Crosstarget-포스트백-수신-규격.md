@@ -20,6 +20,15 @@
 * `user_agent` 사용자 UserAgent
 * `timestamp` 전환발생시간(Timestamp). datetime 필드가 존재할 경우 datetime이 우선시 된다.
 * `package_name` App PackageName
+* `country` 사용자 접속국가
+* `language` 사용자 사용언어
+* `device_name` 사용자 기기명칭(코드값이 아닌 명칭)
+* `device_brand` 사용자 기기브랜드(Samsung, Apple 등)
+* `sdk_version` APP SKD버젼정보
+* `os_version` OS버젼정보
+* `revenue` 상품금액(숫자만 지원)
+* `isp` 네트워크제공업체
+* `reject_reason` 반려사유
 
 #### 예제
 > `http://crosstarget_postback_url`?clk_id=&action=install&google_aid=&ios_ifa=&datetime=2016-11-21+06%3A17%3A25&&device_ip=127.0.1.1&device_model=SM-G925K&user_agent=Mozilla%2F5.0+%28Linux%3B+Android+6.0.1%3B+SM-G925K+Build%2FMMB29K%3B+wv%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Version%2F4.0+Chrome%2F54.0.2840.85+Mobile+Safari%2F537.36
